@@ -80,7 +80,8 @@ python gradient_check.py
 
 Training takes about a minute on a laptop. `python train_numpy.py --help` lists the options.
 
-The comparison also needs TensorFlow and Matplotlib:
+The comparison also needs TensorFlow and Matplotlib. TensorFlow does not support Python 3.15 yet, so use 3.12, 3.13 or
+3.14 for this part:
 
 ```bash
 pip install -r requirements-compare.txt
