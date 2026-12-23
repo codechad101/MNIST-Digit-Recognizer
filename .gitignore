@@ -1,0 +1,11 @@
+# Downloaded dataset
+data/
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/

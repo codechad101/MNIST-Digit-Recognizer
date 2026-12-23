@@ -1,0 +1,2 @@
+# The NumPy network and its gradient check
+numpy==2.5.5
